@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffreceipt"
+version = "0.1.0"
+description = "Make a reviewable Git change packet with an explicit omission receipt"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+keywords = ["git", "code-review", "developer-tools", "ai"]
+dependencies = []
+
+[project.scripts]
+diffreceipt = "diffreceipt:main"
+
+[tool.setuptools]
+py-modules = ["diffreceipt"]
